@@ -1,0 +1,8 @@
+.env*
+!.env.example
+*.test
+*.out
+.DS_Store
+person.json
+company.json
+data/*
